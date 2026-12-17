@@ -127,7 +127,870 @@
 <include><uri>model://box</uri><name>box_r6_s3_1</name><pose>1.6 1.15 0.75 0 0 0</pose></include>
 <include><uri>model://box</uri><name>box_r6_s3_2</name><pose>2.2 1.15 0.75 0 0 0</pose></include>
 <include><uri>model://box</uri><name>box_r6_s3_3</name><pose>2.8 1.15 0.75 0 0 0</pose></include>
-
+<model name="tag_00">
+  <static>true</static>
+  <pose>-2.8 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_00.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_01">
+  <static>true</static>
+  <pose>-2.2 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_01.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_02">
+  <static>true</static>
+  <pose>-1.6 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_02.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_03">
+  <static>true</static>
+  <pose>-2.8 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_03.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_04">
+  <static>true</static>
+  <pose>-2.2 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_04.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_05">
+  <static>true</static>
+  <pose>-1.6 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_05.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_06">
+  <static>true</static>
+  <pose>-2.8 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_06.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_07">
+  <static>true</static>
+  <pose>-2.2 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_07.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_08">
+  <static>true</static>
+  <pose>-1.6 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_08.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_09">
+  <static>true</static>
+  <pose>-0.6 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_09.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_10">
+  <static>true</static>
+  <pose>0 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_10.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_11">
+  <static>true</static>
+  <pose>0.6 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_11.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_12">
+  <static>true</static>
+  <pose>-0.6 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_12.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_13">
+  <static>true</static>
+  <pose>0 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_13.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_14">
+  <static>true</static>
+  <pose>0.6 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_14.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_15">
+  <static>true</static>
+  <pose>-0.6 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_15.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_16">
+  <static>true</static>
+  <pose>0 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_16.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_17">
+  <static>true</static>
+  <pose>0.6 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_17.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_18">
+  <static>true</static>
+  <pose>1.6 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_18.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_19">
+  <static>true</static>
+  <pose>2.2 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_19.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_20">
+  <static>true</static>
+  <pose>2.8 -1.023 0.25 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_20.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_21">
+  <static>true</static>
+  <pose>1.6 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_21.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_22">
+  <static>true</static>
+  <pose>2.2 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_22.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_23">
+  <static>true</static>
+  <pose>2.8 -1.023 0.55 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_23.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_24">
+  <static>true</static>
+  <pose>1.6 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_24.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_25">
+  <static>true</static>
+  <pose>2.2 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_25.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_26">
+  <static>true</static>
+  <pose>2.8 -1.023 0.85 0 0 0</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_26.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_27">
+  <static>true</static>
+  <pose>-2.8 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_27.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_28">
+  <static>true</static>
+  <pose>-2.2 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_28.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_29">
+  <static>true</static>
+  <pose>-1.6 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_29.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_30">
+  <static>true</static>
+  <pose>-2.8 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_30.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_31">
+  <static>true</static>
+  <pose>-2.2 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_31.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_32">
+  <static>true</static>
+  <pose>-1.6 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_32.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_33">
+  <static>true</static>
+  <pose>-2.8 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_33.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_34">
+  <static>true</static>
+  <pose>-2.2 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_34.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_35">
+  <static>true</static>
+  <pose>-1.6 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_35.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_36">
+  <static>true</static>
+  <pose>-0.6 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_36.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_37">
+  <static>true</static>
+  <pose>0 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_37.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_38">
+  <static>true</static>
+  <pose>0.6 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_38.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_39">
+  <static>true</static>
+  <pose>-0.6 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_39.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_40">
+  <static>true</static>
+  <pose>0 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_40.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_41">
+  <static>true</static>
+  <pose>0.6 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_41.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_42">
+  <static>true</static>
+  <pose>-0.6 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_42.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_43">
+  <static>true</static>
+  <pose>0 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_43.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_44">
+  <static>true</static>
+  <pose>0.6 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_44.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_45">
+  <static>true</static>
+  <pose>1.6 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_45.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_46">
+  <static>true</static>
+  <pose>2.2 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_46.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_47">
+  <static>true</static>
+  <pose>2.8 1.023 0.25 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_47.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_48">
+  <static>true</static>
+  <pose>1.6 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_48.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_49">
+  <static>true</static>
+  <pose>2.2 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_49.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_50">
+  <static>true</static>
+  <pose>2.8 1.023 0.55 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_50.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_51">
+  <static>true</static>
+  <pose>1.6 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_51.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_52">
+  <static>true</static>
+  <pose>2.2 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_52.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
+<model name="tag_53">
+  <static>true</static>
+  <pose>2.8 1.023 0.85 0 0 3.14159</pose>
+  <link name="link">
+    <visual name="visual">
+      <geometry><box><size>0.18 0.002 0.18</size></box></geometry>
+      <material>
+        <ambient>1 1 1 1</ambient>
+        <diffuse>1 1 1 1</diffuse>
+        <pbr><metal>
+          <albedo_map>model://box/materials/textures/marker_53.png</albedo_map>
+        </metal></pbr>
+      </material>
+    </visual>
+  </link>
+</model>
 
 <model name="walls">
   <static>true</static>
