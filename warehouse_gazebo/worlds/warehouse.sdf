@@ -73,6 +73,62 @@
   <pose>2.2 1.15 0 0 0 0</pose>
 </include>
 
+<include><uri>model://box</uri><name>box_r1_s1_1</name><pose>-2.8 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s1_2</name><pose>-2.2 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s1_3</name><pose>-1.6 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s2_1</name><pose>-2.8 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s2_2</name><pose>-2.2 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s2_3</name><pose>-1.6 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s3_1</name><pose>-2.8 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s3_2</name><pose>-2.2 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r1_s3_3</name><pose>-1.6 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s1_1</name><pose>-0.6 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s1_2</name><pose>0 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s1_3</name><pose>0.6 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s2_1</name><pose>-0.6 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s2_2</name><pose>0 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s2_3</name><pose>0.6 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s3_1</name><pose>-0.6 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s3_2</name><pose>0 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r2_s3_3</name><pose>0.6 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s1_1</name><pose>1.6 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s1_2</name><pose>2.2 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s1_3</name><pose>2.8 -1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s2_1</name><pose>1.6 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s2_2</name><pose>2.2 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s2_3</name><pose>2.8 -1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s3_1</name><pose>1.6 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s3_2</name><pose>2.2 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r3_s3_3</name><pose>2.8 -1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s1_1</name><pose>-2.8 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s1_2</name><pose>-2.2 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s1_3</name><pose>-1.6 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s2_1</name><pose>-2.8 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s2_2</name><pose>-2.2 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s2_3</name><pose>-1.6 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s3_1</name><pose>-2.8 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s3_2</name><pose>-2.2 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r4_s3_3</name><pose>-1.6 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s1_1</name><pose>-0.6 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s1_2</name><pose>0 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s1_3</name><pose>0.6 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s2_1</name><pose>-0.6 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s2_2</name><pose>0 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s2_3</name><pose>0.6 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s3_1</name><pose>-0.6 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s3_2</name><pose>0 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r5_s3_3</name><pose>0.6 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s1_1</name><pose>1.6 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s1_2</name><pose>2.2 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s1_3</name><pose>2.8 1.15 0.15 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s2_1</name><pose>1.6 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s2_2</name><pose>2.2 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s2_3</name><pose>2.8 1.15 0.45 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s3_1</name><pose>1.6 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s3_2</name><pose>2.2 1.15 0.75 0 0 0</pose></include>
+<include><uri>model://box</uri><name>box_r6_s3_3</name><pose>2.8 1.15 0.75 0 0 0</pose></include>
+
+
 <model name="walls">
   <static>true</static>
 
@@ -178,6 +234,7 @@
     </material>
   </visual>
 </link>
+
 </model>
 
     </world>
