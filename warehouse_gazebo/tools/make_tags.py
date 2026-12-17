@@ -10,7 +10,7 @@ for r, (rx, ry) in enumerate(racks, start=1):
             marker_id = (r - 1) * 9 + (s - 1) * 3 + (i - 1)
             y = ry + 0.127 if ry < 0 else ry - 0.127
             yaw = 0 if ry < 0 else 3.14159
-            print(f'''<model name="tag_{marker_id:02d}">
+            print(f"""<model name="tag_{marker_id:02d}">
   <static>true</static>
   <pose>{round(x, 2)} {round(y, 3)} {round(z + 0.1, 2)} 0 0 {yaw}</pose>
   <link name="link">
@@ -25,4 +25,4 @@ for r, (rx, ry) in enumerate(racks, start=1):
       </material>
     </visual>
   </link>
-</model>''')
+</model>""")
